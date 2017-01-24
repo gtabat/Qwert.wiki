@@ -8,7 +8,7 @@ const Controller = require("qwert/Controller");
 ```javascript
 module.exports = Controller(fn, options);
 ```
-see [fn(#fn) and [options](#options)
+see [fn](#fn) and [options](#options)
 
 ##Arguments
 
